@@ -172,6 +172,15 @@ a {
 }
 
 .logo:before {
+  content: "";
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  background: url("/img/cvc_emblem.jpg") center / contain no-repeat;
+}
+
+.logo:after {
   content: "CVC";
   color: var(--ink);
   font-size: 1.55rem;
@@ -181,6 +190,12 @@ a {
 
 .nav--header {
   margin-left: auto;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
 }
 
 .nav--header .item--nav {
