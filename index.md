@@ -30,12 +30,13 @@ feature_text: |
     </div>
   </article>
 
-  <article class="feature-card feature-card--calendar">
+  <article class="feature-card feature-card--events">
     <div class="feature-card__copy">
-      <p class="section-kicker">On the calendar</p>
+      <p class="section-kicker">Make a plan</p>
       <h2>Upcoming rides &amp; events</h2>
+      <p>Find the next group ride, race, or get-together on the CVC calendar.</p>
+      <a class="button button--primary" href="/events/">Explore events</a>
     </div>
-    <iframe class="calendar-small" src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23ffffff&amp;ctz=America%2FNew_York&amp;src=ZW1haWxjdmNiaWxlQGdtYWlsLmNvbQ&amp;color=%23039BE5&amp;mode=AGENDA&amp;title=Upcoming%20Events&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0" height="600" title="CVC upcoming events"></iframe>
   </article>
 </section>
 
