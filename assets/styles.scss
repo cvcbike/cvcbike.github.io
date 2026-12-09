@@ -22,10 +22,6 @@ $bodytype: (
   cap-height: 0.75
 ) !default;
 
-.footer {
-    background-color: grey !important; 
-}
-
 .events {
   p {
     padding-left: 5px;
@@ -63,16 +59,6 @@ $bodytype: (
 {
 padding: 25px 25px 25px 25px;
 }
-
-.logo:before {
-  content: "Cumberland Valley Collective.";
-}
-.logo {
-  img {
-    display: none;
-  }
-}
-
 
 .calendar {
   position: absolute;
@@ -171,17 +157,22 @@ a {
   align-items: center;
 }
 
-.logo:before {
-  content: "";
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  text-decoration: none;
+}
+
+.logo img {
   display: block;
   width: 38px;
   height: 38px;
   flex: 0 0 38px;
-  background: url("/img/cvc_emblem.jpg") center / contain no-repeat;
+  object-fit: contain;
 }
 
-.logo:after {
-  content: "CVC";
+.logo__text {
   color: var(--ink);
   font-size: 1.55rem;
   font-weight: 800;
@@ -190,12 +181,6 @@ a {
 
 .nav--header {
   margin-left: auto;
-}
-
-.logo {
-  display: inline-flex;
-  align-items: center;
-  gap: .55rem;
 }
 
 .nav--header .item--nav {
@@ -501,17 +486,41 @@ body:not(.cumberland-valley-collective) .header .feature:after {
 }
 
 .footer {
-  background: #111815;
+  background: var(--navy);
   color: rgba(255, 255, 255, .72);
-  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, .12);
 }
 
 .footer .container {
   max-width: 1180px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.footer .copyright {
+  margin: 0;
+}
+
+.footer .nav--footer {
+  margin-left: auto;
+}
+
+.footer .nav--footer .list {
+  margin-bottom: 0;
 }
 
 .footer a {
   color: var(--white);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--highlight);
 }
 
 body:not(.cumberland-valley-collective) .article--page {
@@ -524,6 +533,17 @@ body:not(.cumberland-valley-collective) .article--page {
   border: 1px solid var(--line);
   border-radius: 18px;
   box-shadow: 0 18px 50px rgba(23, 32, 29, .07);
+}
+
+@media (max-width: 760px) {
+  .footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer .nav--footer {
+    margin-left: 0;
+  }
 }
 
 .article--page > h1 {
