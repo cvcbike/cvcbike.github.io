@@ -1,6 +1,6 @@
 ---
 layout: page
-title: <div style="color:black">Thanks for visiting our store!</div>
+title: Thanks for visiting our store!
 feature_image: "/img/header.jpg"
 ---
 
@@ -8,4 +8,5 @@ feature_image: "/img/header.jpg"
               "http://shop.cvc.bike", "_blank");</script>
 
 
-If you weren't redirected, click here: <a href="http://shop.cvc.bike">shop.cvc.bike</a>
+<p class="page-lede">If you weren't redirected, continue to the CVC store below.</p>
+<a class="button button--primary" href="http://shop.cvc.bike">Visit the CVC store</a>

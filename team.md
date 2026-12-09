@@ -1,13 +1,13 @@
 ---
 layout: page
-title: <div style="color:black;">The Collective</div>
+title: The Collective
 feature_image: "/img/hdr_team.jpeg"
 ---
-<h3>Our Mission:</h3>
+<h3>Our Mission</h3>
 We've formed to support cyclists of all ages, but particularly young adults, by providing equipment, fostering their development within the cycling world, creating opportunities to compete, and nurturing talent. CVC also strives to build a strong cycling community by hosting events and engaging on social media.
 
 <h3>Meet the Team</h3>
-<ul>
+<ul class="team-roster">
     <li>Alexander Wolfe - Philadelphia, PA</li>
     <li>Andrew Wolfe - Philadelphia, PA</li>
     <li>Benjamen Shrewsberry - Raleigh, NC</li>

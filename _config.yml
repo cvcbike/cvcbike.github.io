@@ -44,6 +44,8 @@ navigation_header:
   url: /events/
 - title: Blog
   url: /blog/
+- title: Membership
+  url: /membership/
 - title: Instagram
   url: https://instagram.com/cvc.bike
 
