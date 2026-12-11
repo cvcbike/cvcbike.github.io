@@ -40,6 +40,27 @@ feature_text: |
   </article>
 </section>
 
+{% assign latest_post = site.posts.first %}
+{% if latest_post %}
+<section class="latest-post">
+  <article class="feature-card feature-card--post{% if latest_post.feature_image %} feature-card--with-image{% endif %}">
+    {% if latest_post.feature_image %}
+    <a class="latest-post__image" href="{{ latest_post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ latest_post.feature_image | relative_url }}" alt="">
+    </a>
+    {% endif %}
+    <div class="feature-card__copy">
+      <p class="section-kicker">From the blog</p>
+      <h2><a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a></h2>
+      <p class="latest-post__date"><time datetime="{{ latest_post.date | date_to_xmlschema }}">{{ latest_post.date | date: "%B %-d, %Y" }}</time></p>
+      <p>{{ latest_post.excerpt | strip_html | normalize_whitespace | truncatewords: 40 }}</p>
+      <a class="text-link" href="{{ latest_post.url | relative_url }}">Read the full post <span aria-hidden="true">→</span></a>
+      <a class="text-link latest-post__all" href="{{ '/blog/' | relative_url }}">All posts</a>
+    </div>
+  </article>
+</section>
+{% endif %}
+
 <section class="partner-panel">
   <div>
     <p class="section-kicker">Partner with CVC</p>
